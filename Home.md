@@ -1,3 +1,5 @@
+# TYFYC
+
 Tyfyc stands for “thank you for your consideration”. This app assist you with customizing a  resume and tracking your job applications. 
 
 TYFYC does not track or store you data. Instead, it allows you to upload load and export resumes and your job hunt spreadsheet, and the information is only stored short-term locally in the browsers cookies.
