@@ -120,8 +120,8 @@ The goal is deliver as much functionality as quickly as possible. Even with inco
 - [x]  Auto-fill important fields from a copy paste job-posting
     - [x]  Company name
     - [x]  Job Title
-- [ ]  Highlight technical skills from job posting
-- [ ]  One click add skill from job post to resume
+- [x]  Highlight technical skills from job posting
+- [x]  One click add skill from job post to resume
 
 ## Phase 2- wire up Chat GPT API for suggestions
 
@@ -135,9 +135,9 @@ The use cases of the app is simple enough that Ai could fulfill the request reli
 
 ### **To Dos:**
 
-- [ ]  Setup  ChatGPT API to app
-- [ ]  Auto-fill all fields from copy/paste of job post
-- [ ]  Auto-fill all fields from link of job post
+- [x]  Setup  ChatGPT API to app
+- [x]  Auto-fill all fields from copy/paste of job post
+- [ ]  Auto-fill all fields from link of job post - Out of scope
 - [ ]  Auto-fill all fields from imported of resume
 - [ ]  Make suggested updates to resume
 
@@ -153,7 +153,7 @@ This approach is cheaper and more focused on our specific use case. Is fast and 
 
 ### **To Dos:**
 
-- [ ]  Set up Python (Flask) backend
+- [x]  Set up Python (Flask) backend
 - [ ]  Introduce NLP package such as NLTK
 - [ ]  Train a job posting model
 - [ ]  Train a resume model
