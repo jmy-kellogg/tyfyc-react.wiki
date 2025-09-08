@@ -137,9 +137,9 @@ The use cases of the app is simple enough that Ai could fulfill the request reli
 
 - [x]  Setup  ChatGPT API to app
 - [x]  Auto-fill all fields from copy/paste of job post
+- [x]  Auto-fill all fields from imported of resume
+- [x]  Make suggested updates to resume
 - [ ]  Auto-fill all fields from link of job post - Out of scope
-- [ ]  Auto-fill all fields from imported of resume
-- [ ]  Make suggested updates to resume
 
 ## Phase 3 - build custom NLP for suggestions
 
